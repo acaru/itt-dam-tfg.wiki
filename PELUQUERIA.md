@@ -6,7 +6,7 @@ Creación de nuevas citas que se pueden asignar a usuarios ya existentes en la b
 
 ![NewCitaPeluqueria](https://github.com/acaru/itt-dam-tfg/blob/develop/wiki-images/peluqueria/2-crear%20nueva%20cita.png)
 
-Pantalla de edición de citas.
+Pantalla de edición de citas. El propietario puede finalizar citas cuándo termine la cita que bien no se borra de la base de datos a modo estadístico (semanal, mensual...) o bien la puede borrar y en este caso sí se borraría de la base de datos.
 
 ![EditCitaPeluqueria](https://github.com/acaru/itt-dam-tfg/blob/develop/wiki-images/peluqueria/3-editar%20cita.png)
 
