@@ -6,7 +6,7 @@ Se pueden crear peluquerías con datos como el nombre, dirección, días que est
 
 ![NewPeluRoot](https://github.com/acaru/itt-dam-tfg/blob/develop/wiki-images/root/2-crearPeluqueria.png)
 
-Se puede modificar datos de la peluquería como nombre, dirección y días abierto. Por seguridad, en caso de querer eliminarlas, se hará desde bases de datos.
+Se pueden modificar datos de la peluquería como nombre, dirección y días abierto. Por seguridad, en caso de querer eliminarlas, se hará desde bases de datos.
 
 ![EditPeluRoot](https://github.com/acaru/itt-dam-tfg/blob/develop/wiki-images/root/3-modificarPeluqueria.png)
 
